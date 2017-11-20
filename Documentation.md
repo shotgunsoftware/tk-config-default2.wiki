@@ -1,0 +1,1 @@
+For more information on setting up and administering the default configuration, please see the [Integrations Admin Guide](https://support.shotgunsoftware.com/hc/en-us/articles/115000067493-Integrations-Admin-Guide).
